@@ -9,7 +9,7 @@ component
       environment = readEnv("FORGE_ENV", "production"),
       // Shows error details and enables ?reload=true. Never turn on in production.
       debug = readEnv("FORGE_DEBUG", "false") == "true",
-      csrfKey = "forgeskeleton"
+      csrfKey = "forgetask"
     };
   }
 

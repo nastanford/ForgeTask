@@ -1,5 +1,5 @@
 component {
-  this.name = "ForgeSkeleton";
+  this.name = "ForgeTask";
 
   // Sessions back the CSRF tokens and the post-redirect-get flash messages.
   this.sessionManagement = true;
