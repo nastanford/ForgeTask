@@ -146,7 +146,8 @@ component
       path = arguments.path,
       regex = len(regex) ? "^" & regex & "/?$" : "^/$",
       paramNames = paramNames,
-      controller = lCase(listFirst(arguments.handler, ".")),
+      // Case is kept as written: "HomeController" must match controllers/HomeController.cfc on case-sensitive file systems.
+      controller = listFirst(arguments.handler, "."),
       action = listLast(arguments.handler, ".")
     });
 

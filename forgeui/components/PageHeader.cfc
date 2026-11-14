@@ -1,14 +1,14 @@
 component extends="forgeui.Component"
 {
 
-  // The hero header at the top of each pattern page. `actions` is trusted HTML (e.g. ui.button()).
+  // The hero header at the top of a page. `actions` is trusted HTML (e.g. ui.button()).
   string function render(
     required string title,
     string description = "",
     string eyebrow = "",
     string eyebrowIcon = "",
     string backHref = "/index.cfm",
-    string backText = "Back to Showcase",
+    string backText = "Back",
     string actions = "",
     struct attributes = {}
   )

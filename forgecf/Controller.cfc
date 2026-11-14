@@ -3,7 +3,7 @@ component
 
   /**
    * Base class for every controller. Declare services as properties and they are injected:
-   *   property name="dashboardService" inject="true";
+   *   property name="greetingService" inject="true";
    * Actions receive the request and return a response:
    *   function show(required req) { return view("detail/show", data, "Title"); }
    * The helpers below are private, so they are never reachable as URLs.

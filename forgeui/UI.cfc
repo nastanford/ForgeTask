@@ -5,7 +5,7 @@ component
    * ForgeUI entry point, available in every view as `ui`:
    *   #ui.badge("Active", "success")#
    *   #ui.button("Save", "primary", "", "save", "", { "data-action" = "save" })#
-   *   #ui.pageHeader(title = "Data Grid", eyebrow = "Data Pattern", eyebrowIcon = "table")#
+   *   #ui.pageHeader(title = "Users", eyebrow = "Admin", eyebrowIcon = "people")#
    * Components are built once and shared, so they must not keep per-call state.
    * Swap one with register("badge", new my.Badge(getHtml(), this)) to restyle it app-wide.
    */
